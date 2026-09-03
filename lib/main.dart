@@ -23,7 +23,7 @@ class _MyAppState extends State<MyApp> {
       home: Scaffold(
         appBar: AppBar(
           title: Text(
-            'Task Manager',
+            'My Task Manager',
           ),
         ),
         body: Column(
